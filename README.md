@@ -143,7 +143,7 @@ como orígenes autorizados del cliente OAuth web.
 ## Cómo correrlo en local
 
 1. Necesitas `backColimaApp` accesible (local en `http://localhost:3000/api` o
-   el de producción, `https://colimaapp.herokuapp.com/api`).
+   el de producción, `https://api.colimago.mx/api`).
 2. Abre una terminal dentro de esta carpeta (`colimago`) y corre:
    ```
    npm install
@@ -174,7 +174,7 @@ captura (para Production y Preview):
 
 | Variable             | Valor                                        |
 | -------------------- | -------------------------------------------- |
-| `COLIMA_BACKEND_URL` | `https://colimaapp.herokuapp.com/api`        |
+| `COLIMA_BACKEND_URL` | `https://api.colimago.mx/api`        |
 | `SESSION_SECRET`     | un valor aleatorio largo (ver `.env.example`) |
 | `ADMIN_USER_ID`      | `6705a6ce37e1cf2548b7f44c`                   |
 | `PANEL_ACTIVO`       | `1` solo para prender el panel (hoy no está: apagado) |
